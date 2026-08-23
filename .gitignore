@@ -1,5 +1,4 @@
 case study tex/*
-claude work/*
 Minor Project v1/artifacts/*
 Minor Project v1/DATASET/*
 Minor Project v1/fake_env/*
@@ -13,6 +12,7 @@ Minor Project v2/for_256/*
 Minor Project v2/scraper/case_study_data/*
 
 minor report tex/*
+tex files/*
 v3/*
 
 # Byte-compiled / optimized / DLL files
