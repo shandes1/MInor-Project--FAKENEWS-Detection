@@ -1,0 +1,57 @@
+# Core
+numpy
+pandas
+scipy
+
+# Classical ML
+scikit-learn
+
+# NLP preprocessing
+nltk
+
+# Deep learning (PyTorch + HF, CUDA 12.1 build — install torch separately, see note below)
+torch
+transformers
+datasets
+
+# Deep learning (LSTM — CUDA-enabled build, install separately, see note below)
+tensorflow
+
+# Interpretability
+lime
+shap
+
+# Backend
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+
+# Utilities
+tqdm
+matplotlib
+seaborn
+joblib
+requests
+
+# Scraping
+beautifulsoup4
+feedparser
+requests
+
+statsmodels
+
+# --- Install notes ---
+# 1. Install torch separately with the correct CUDA index (RTX 3050, CUDA 12.1):
+#    pip install torch --index-url https://download.pytorch.org/whl/cu121
+#
+# 2. Install tensorflow with GPU support separately if not already present
+#    (check TF/CUDA version compatibility for your driver before installing).
+#
+# 3. After installing nltk, download required corpora (run once in Python):
+#    import nltk
+#    nltk.download('punkt')
+#    nltk.download('stopwords')
+#    nltk.download('wordnet')
+#
+# 4. Use with: pip install -r requirements.txt --break-system-packages (if not using conda env)
