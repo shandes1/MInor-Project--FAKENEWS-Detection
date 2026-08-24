@@ -1,19 +1,20 @@
-case study tex/*
-Minor Project v1/artifacts/*
-Minor Project v1/DATASET/*
-Minor Project v1/fake_env/*
-Minor Project v1/scraper/case_study_data/*
+AI/case study tex/*
+AI/Minor Project v1/artifacts/*
+AI/Minor Project v1/DATASET/*
+AI/Minor Project v1/fake_env/*
+AI/Minor Project v1/scraper/case_study_data/*
 
 
-Minor Project v2/artifacts/*
-Minor Project v2/DATASET/*
-Minor Project v2/fakenews_env/*
-Minor Project v2/for_256/*
-Minor Project v2/scraper/case_study_data/*
+AI/Minor Project v2/artifacts/*
+AI/Minor Project v2/DATASET/*
+AI/Minor Project v2/fakenews_env/*
+AI/Minor Project v2/for_256/*
+AI/Minor Project v2/scraper/case_study_data/*
 
-minor report tex/*
-tex files/*
+AI/minor report tex/*
+AI/tex files/*
 v3/*
+tex files/*
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
